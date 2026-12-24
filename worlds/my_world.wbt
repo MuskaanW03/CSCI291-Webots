@@ -1,0 +1,945 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/appearances/protos/Parquetry.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.613307201542971 -0.5824087248745569 -0.5335300869918418 4.154428996072831
+  position -0.4639159120936894 0.3169373057517595 6.207720843483539
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+  luminosity 0.3
+  castShadows FALSE
+}
+RectangleArena {
+  floorSize 5 4
+  floorAppearance Parquetry {
+    type "light strip"
+  }
+}
+E-puck {
+  hidden position_0_0 286.804048446043
+  hidden position_0_1 313.5316276433089
+  hidden rotation_1 0 -1 0 2.2224756842179803
+  hidden rotation_2 0 -1 0 0.6276377156704007
+  translation -1.42649 0.342505 0
+  controller "week_8_controller"
+  turretSlot [
+    LightSensor {
+      rotation 0 1 0 -1.5708
+      name "light"
+      lookupTable [
+        0 0 0
+        100000 100000 0
+      ]
+    }
+    DistanceSensor {
+      rotation 0 0 1 -1.5708
+      name "ds_right"
+      lookupTable [
+        0 0 0
+        0.3 0.3 0
+      ]
+    }
+    DistanceSensor {
+      rotation 0 0 1 1.5708
+      name "ds_left"
+      lookupTable [
+        0 0 0
+        0.3 0.3 0
+      ]
+    }
+    DistanceSensor {
+      name "ds_front"
+      lookupTable [
+        0 0 0
+        0.3 0.3 0
+      ]
+    }
+  ]
+}
+Solid {
+  translation -0.6975199591133472 0.29992065373603344 0.049701776690939274
+  rotation -3.942736755862986e-06 3.91665669587046e-06 -0.9999999999845572 1.564275821926014
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.76 0.01 0.1
+      }
+    }
+  ]
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -3.3879874096253615e-09 -6.013776798985619e-09 -2.8336032935265866e-11
+  angularVelocity 2.059499826901772e-09 -3.1392169152603566e-07 3.168698473021509e-08
+}
+Solid {
+  translation -0.6973809560959954 -0.4599823720956233 0.04984304183067295
+  rotation -1.9128109419535024e-05 1.938837669667759e-05 -0.9999999996291031 1.583853035557622
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.4 0.01 0.1
+      }
+    }
+  ]
+  name "solid(6)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 5.235995234336051e-09 -1.7517770282103612e-10 -5.038199191176318e-11
+  angularVelocity -1.4828974519041934e-08 -1.1165598169257881e-06 -2.8968435434294607e-07
+}
+Solid {
+  translation -0.5199434378041423 -2.6804678941426232e-05 0.04835192286429664
+  rotation -1.4837596609061374e-05 1.4832445672082187e-05 -0.999999999779922 1.570716440194997
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 1.4 0.03 0.1
+      }
+    }
+  ]
+  name "solid(2)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -1.96486168925472e-08 -1.9142442586738233e-10 -1.3127662784951264e-10
+  angularVelocity 2.935777237459166e-10 -1.3818926365041263e-06 6.805891083296683e-08
+}
+Solid {
+  translation 0.492361985360303 0.4900934842799215 0.049686073592127455
+  rotation 0.0002498765104041686 -0.00025186956665655333 -0.9999999370617235 1.5767796584638505
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.8 0.01 0.1
+      }
+    }
+  ]
+  name "solid(20)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 1.2376474174160086e-06 4.0422938229201e-08 6.299260136620067e-10
+  angularVelocity 1.72831458519599e-07 2.480446357775878e-05 -5.667104391064116e-09
+}
+Solid {
+  translation 0.24999927562003993 0.30001438614059084 0.049686058337478384
+  rotation -1.1910318069014784e-06 1.2013747331481058e-06 -0.9999999999985689 1.5708037660931624
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.8 0.01 0.1
+      }
+    }
+  ]
+  name "solid(22)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -4.157507725172098e-09 1.4168407239667525e-08 5.758875332197234e-10
+  angularVelocity -2.24012717354217e-10 -3.600198763170648e-08 -3.61796322723413e-08
+}
+Solid {
+  translation 0.6531279021550899 -0.4900091595862043 0.04968611796230508
+  rotation -0.00011374384799613353 0.00011327694526772399 -0.9999999871153354 1.5668417671259438
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.8 0.01 0.1
+      }
+    }
+  ]
+  name "solid(24)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 1.7017642191807788e-07 -1.0938258592998618e-09 -1.401070015517874e-09
+  angularVelocity 3.2452384125309136e-08 -8.124281058439684e-06 2.8161339635532553e-07
+}
+Solid {
+  translation 0.8800134785287463 -0.09998333521329555 0.04984303721533156
+  rotation -0.00012180992292664381 0.00012382614472038016 -0.9999999849147143 1.5708134541233023
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.4 0.01 0.1
+      }
+    }
+  ]
+  name "solid(25)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -5.985068579288096e-07 1.0342996219381279e-07 1.4565106446980214e-10
+  angularVelocity -9.825251744654307e-08 -1.1991371491650919e-05 -5.1806935416053185e-08
+}
+Solid {
+  translation 0.6479885099746369 -1.271386153200096 0.04988227999999998
+  rotation -1.089523417592342e-16 7.755927455202584e-17 -1 1.5849154849681615
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(30)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 1.58035749970382e-17 -1.0795080209848559e-18 1.0840460035732846e-20
+  angularVelocity -2.599508860768299e-16 5.160349052606788e-16 -2.844485728699195e-17
+}
+Solid {
+  translation 0.2600581782225726 -1.2807528840569857 0.049882282397957854
+  rotation -4.490800620386617e-05 4.4541139162183526e-05 -0.9999999979996791 1.56294141589965
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(36)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -5.46454843561537e-08 -2.828253119665116e-10 -8.746994240064796e-11
+  angularVelocity 3.1294579729184636e-08 -3.90430463637238e-06 8.375788992878603e-07
+}
+Solid {
+  translation 0.012433134995682207 -1.2818044022196726 0.049882280000000015
+  rotation 7.539100991241197e-17 -7.634196870371136e-17 -1 1.5844301207105953
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(37)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 1.0193305310084585e-16 1.2653204280737996e-17 -4.7372255569556335e-17
+  angularVelocity -6.404276701509861e-17 2.022459936304614e-15 4.721363835516658e-18
+}
+Solid {
+  translation -0.3729814832783294 -1.280713940109996 0.04988228000000002
+  rotation -3.926360197169662e-16 3.31850617969314e-16 -1 1.4993185272960965
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(40)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 3.145406335757924e-16 1.5182495554449422e-17 -2.77951815417435e-21
+  angularVelocity -2.978401209787267e-16 6.016441455883286e-15 -6.466390823318559e-18
+}
+Solid {
+  translation -0.6035959654293982 -1.1599990671592122 0.04979204093480273
+  rotation 0.0001161123096084183 -0.00011621281295573954 -0.9999999865062568 1.5719161659300789
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.53 0.01 0.1
+      }
+    }
+  ]
+  name "solid(41)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -8.165219006984811e-08 -1.889305806317923e-09 4.331352095313125e-09
+  angularVelocity 2.516611638690198e-08 7.376924102342045e-06 1.0510012392838944e-06
+}
+Solid {
+  translation 0.023436633954661622 -0.7502113382789932 0.04988228354379826
+  rotation -0.00011100997466751736 0.00010845792717485937 -0.9999999879568315 1.5479796208325927
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(38)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 3.986369667312766e-08 -1.1865805291222376e-07 3.1576795341688294e-09
+  angularVelocity 1.1823260030839807e-07 -5.996876628467771e-06 2.1107010502117326e-06
+}
+Solid {
+  translation 0.25164733036328507 -0.740008015822595 0.04988227109341047
+  rotation 3.5874669857639046e-05 -3.760639551100182e-05 -0.9999999986493836 1.6194378620002623
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(39)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -1.5081385834910447e-07 6.918131816175303e-09 3.0769759480509947e-10
+  angularVelocity 4.7614516693698707e-08 1.0192795199684213e-06 -1.8930310765961655e-06
+}
+Solid {
+  translation 0.8800024357903362 -0.9700105374111416 0.04964683293114123
+  rotation -6.185965739057525e-06 6.184263671280284e-06 -0.9999999999617444 1.5707932036809662
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.9 0.01 0.1
+      }
+    }
+  ]
+  name "solid(29)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -1.072253744137249e-07 2.1610118109293043e-08 -2.487817785673114e-09
+  angularVelocity -5.909198962990726e-09 -2.281997318986264e-06 1.0837454514652536e-08
+}
+Solid {
+  translation -0.36093922064648787 0.9207645480567165 0.04466335999999999
+  rotation 3.688057359338853e-18 4.5450306442209477e-17 1 3.1412733473200913
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 1.7 0.08 0.1
+      }
+    }
+  ]
+  name "solid(14)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -4.192936608735598e-19 -1.7539279929448133e-17 -3.3916193286894016e-17
+  angularVelocity 1.5301159091018358e-15 -1.778097226188585e-17 -1.1635896236384657e-17
+}
+Solid {
+  translation -0.8450798563605711 0.6825260562027905 0.04988224977525246
+  rotation -0.00022299252406278688 -5.3422558394819356e-06 0.9999999751228971 0.016805900150382812
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(3)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 7.186039032647285e-07 1.1410801550084305e-08 1.4094120122840928e-09
+  angularVelocity 1.711728828476884e-07 5.591201081679288e-09 2.5001316673912454e-08
+}
+Solid {
+  translation -0.36141304453919515 0.6856321402605144 0.04967039134898345
+  rotation -0.031090903102204012 -8.097904577596135e-05 0.9995165577351302 0.004445702124864039
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.28 0.03 0.1
+      }
+    }
+  ]
+  name "solid(15)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -2.6215630460109114e-11 -8.71752952607347e-08 -3.0017798194304394e-10
+  angularVelocity 6.511894877444766e-06 3.1272210331461506e-08 1.5878794975109084e-06
+}
+Solid {
+  translation 0.10468305429212671 0.7008361601970853 0.04988228973888967
+  rotation -0.008490341945129798 -0.00012766823632740987 0.9999639482473737 0.029693987943775625
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(19)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -3.198748747430344e-09 1.2739317694151107e-07 -2.663141648023038e-10
+  angularVelocity 7.329509685721881e-06 2.186394240036986e-07 1.835322003167857e-06
+}
+Solid {
+  translation 0.6844749401297434 0.09501208284385873 0.04984303018068878
+  rotation -0.0018367239718346828 -4.729234436032131e-05 0.9999983121028181 0.05244825795783897
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.4 0.01 0.1
+      }
+    }
+  ]
+  name "solid(21)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -6.332921056971536e-09 1.3001688301816922e-07 3.1718826680166115e-10
+  angularVelocity 1.8818763508276803e-06 9.727138524850747e-08 1.5347936995106827e-06
+}
+Solid {
+  translation 0.446522321593411 -0.099110034368371 0.04984303427317378
+  rotation 0.00854888108132938 0.00013539038654323074 0.9999634484828436 0.030612665295034838
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.4 0.01 0.1
+      }
+    }
+  ]
+  name "solid(23)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -2.3224183772974081e-07 -1.4799394190499032e-08 4.727037605823051e-10
+  angularVelocity -7.936647025861583e-06 -2.479938078890867e-07 1.977871421181132e-06
+}
+Solid {
+  translation 0.44965759087827795 -0.8863705885007587 0.049843023290144395
+  rotation 0.018720086436339555 0.0002831301297791259 0.999824723739689 0.016589503910263592
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.4 0.01 0.1
+      }
+    }
+  ]
+  name "solid(32)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -1.1206297253929495e-07 7.92668041059328e-07 7.493588327067502e-10
+  angularVelocity -1.6099088486021576e-05 -3.7579972861640264e-07 2.99894412037379e-08
+}
+Solid {
+  translation -0.28827472999872494 -0.898552769002502 0.0497566945891235
+  rotation 4.416021737514372e-05 -1.4790864199963781e-06 0.9999999990238437 0.016438163309061827
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.62 0.01 0.1
+      }
+    }
+  ]
+  name "solid(34)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 2.0221148735450866e-08 1.512079603838508e-07 -7.45144846755832e-09
+  angularVelocity -3.1800234659164362e-06 -5.637474541786606e-08 7.169868189093143e-09
+}
+Solid {
+  translation -0.17298564928570623 -1.1330388112908683 0.049843040000000005
+  rotation -4.367238181896443e-15 4.51629840391156e-16 1 0.03502386508612927
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.4 0.01 0.1
+      }
+    }
+  ]
+  name "solid(35)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 1.608983511151661e-17 -3.556959444637971e-16 3.552335256148456e-17
+  angularVelocity 7.212117644632941e-15 4.73046425705382e-16 1.4167894848982269e-19
+}
+Solid {
+  translation 0.45477425330697324 -1.120852084789655 0.04984304000000002
+  rotation -4.248826802094129e-15 2.6970990175459716e-16 1 0.024224207227663528
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.4 0.01 0.1
+      }
+    }
+  ]
+  name "solid(33)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 2.761102124187244e-17 -3.3098871976912666e-16 -7.106168482803161e-17
+  angularVelocity 6.68488191239971e-15 4.659873705705461e-16 9.016360567214449e-18
+}
+Solid {
+  translation 1.0711292987168048 -0.29886548900586213 0.04984304942925412
+  rotation 0.007491142505888195 0.0001244529492747983 0.9999719332538388 0.032810390282966374
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.4 0.01 0.1
+      }
+    }
+  ]
+  name "solid(26)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -1.0538970320462902e-09 4.589313375156706e-08 -2.0888336389762374e-10
+  angularVelocity -8.351717120144715e-06 -2.755645791514556e-07 1.7288699808769673e-06
+}
+Solid {
+  translation 1.074545489941536 -0.513913405707393 0.04984304071356809
+  rotation -0.028098245639310234 -7.963445838861598e-05 0.9996051631771147 0.005539404172701977
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.4 0.01 0.1
+      }
+    }
+  ]
+  name "solid(27)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -8.308837251090778e-08 1.3196420680266413e-08 2.6926842622257902e-09
+  angularVelocity 4.6121102068329275e-06 3.955479986416236e-08 -1.2167986597355785e-06
+}
+Solid {
+  translation -0.9993419195125408 0.32999694221823034 0.04972534477511973
+  rotation 0.00023095827068426016 -0.00023041442142301955 -0.9999999467837344 1.5688146996305679
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.7 0.01 0.1
+      }
+    }
+  ]
+  name "solid(5)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 3.56332010650881e-07 -1.1660100888373683e-08 -9.073231613646725e-10
+  angularVelocity -4.6635807707088383e-08 2.1495322975021907e-05 2.051816081106566e-06
+}
+Solid {
+  translation -0.22957233751466433 0.5211437305258793 0.0498822763041371
+  rotation 9.715702625578572e-05 -9.948134294548164e-05 -0.9999999903319875 1.6059900346885643
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(16)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 1.1466431450866262e-07 -2.392472626381683e-07 2.546137523317531e-10
+  angularVelocity 2.4807247998320383e-07 8.609056382340479e-06 -1.873402960582279e-06
+}
+Solid {
+  translation -0.039825385569851914 0.5413879071779929 0.0498822782244917
+  rotation 2.258206674777522e-07 -2.3722938161613136e-07 -0.9999999999999464 1.5692745823477576
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(18)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 4.298839479446397e-09 -9.629274438242382e-08 1.0050086981504421e-10
+  angularVelocity 6.234447068692945e-10 2.6103774959097055e-08 2.408692851153692e-09
+}
+Solid {
+  translation -1.2064618392501336 0.653162222477843 0.04982339771391871
+  rotation -2.7386641243591496e-06 2.5487899756155153e-06 -0.9999999999930016 1.5699972347568085
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.45 0.01 0.1
+      }
+    }
+  ]
+  name "solid(7)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -1.1919364990441302e-08 1.1201567769535276e-06 1.0457608192329236e-09
+  angularVelocity 9.006294766379707e-09 -2.4816318060909077e-07 8.928231350360176e-08
+}
+Solid {
+  translation -1.2046933264330761 0.11970685734524313 0.04989012904159609
+  rotation 5.717051749105727e-05 -5.9086161894949584e-05 -0.9999999966201788 1.6042274725981027
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.28 0.01 0.1
+      }
+    }
+  ]
+  name "solid(8)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 7.120717886983086e-08 -9.002048327956731e-08 -1.6440537819282905e-11
+  angularVelocity 1.7009175437941064e-07 5.1280319757818295e-06 -1.1958422410922701e-06
+}
+Solid {
+  translation -1.3499441274871895 0.26244060360901494 0.04988228151366312
+  rotation -0.003791805596562223 -3.141603234589092e-05 0.9999928105858316 0.016233611331207244
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(9)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 7.108628850549038e-10 -4.904018141693026e-08 -5.942771020457644e-11
+  angularVelocity 2.7403349629976378e-06 4.492635538447734e-08 5.659123171346731e-07
+}
+Solid {
+  translation -1.3524614012918295 0.4215760777769151 0.04988228964405679
+  rotation 0.06547413863827499 0.0003405405602516037 0.9978542083900346 0.010860636185996534
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(10)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -1.846935486047636e-08 5.474681068698414e-07 1.4141581532998942e-10
+  angularVelocity -3.3361566805596166e-05 -3.542994215822733e-07 -7.459149550028787e-06
+}
+Solid {
+  translation -1.1038672954420852 -0.010002997378265831 0.049921517000533586
+  rotation 0.9975081240253362 0.06800796338262827 -0.01877390263109309 2.853594845944059e-06
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.2 0.01 0.1
+      }
+    }
+  ]
+  name "solid(11)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 1.862986303424046e-07 -8.491400665238508e-11 1.146716854444232e-10
+  angularVelocity -1.2737433633306457e-07 -8.594714606666227e-09 -2.8756021747566907e-08
+}
+Solid {
+  translation -0.1292257335770516 0.3841622576823279 0.049921514867337514
+  rotation 0.017031661537654657 0.0010638770629313788 0.9998543847335278 0.0003903883245821544
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.2 0.01 0.1
+      }
+    }
+  ]
+  name "solid(17)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 3.164261010523208e-07 3.6409407201763627e-09 1.769236845711326e-10
+  angularVelocity -3.039611738703785e-07 -1.8835585566592366e-08 -4.1766986834960076e-08
+}
+Solid {
+  translation 1.2778266270642105 -0.4001122724606617 0.04990974926480587
+  rotation 2.701970025152489e-05 2.7456935793734365e-05 0.9999999992580262 1.5864506926017894
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.23 0.01 0.1
+      }
+    }
+  ]
+  name "solid(28)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -3.425444144858107e-08 -4.68695582526207e-10 -4.8162563726805526e-11
+  angularVelocity 3.753317742703635e-08 -2.368981692951866e-06 6.840173154193683e-07
+}
+Solid {
+  translation 0.7674003398686077 -1.4225922673502687 0.04990975169409586
+  rotation 0.007530171075256107 -8.595099358412786e-05 -0.9999716441659754 0.022403184963028986
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.23 0.01 0.1
+      }
+    }
+  ]
+  name "solid(31)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -2.1626820370777549e-10 -9.913294650865575e-09 -6.954959118687914e-11
+  angularVelocity -5.132178067311466e-06 1.1591181374407667e-07 -2.1632553101414206e-06
+}
+Solid {
+  translation 0.13611712380876298 -1.420003671162182 0.04990582140358305
+  rotation -0.0013002670757966156 -0.014938497717786457 0.9998875689753659 6.145311775767351e-06
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.24 0.01 0.1
+      }
+    }
+  ]
+  name "solid(42)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -1.403647658326285e-07 -1.1878819609205357e-09 1.0487593014836104e-10
+  angularVelocity -1.8057097987560315e-09 4.100327714441935e-09 3.809861309006474e-08
+}
+Solid {
+  translation 0.13334603186012903 -0.5974759584429798 0.04990582528262879
+  rotation -0.004816392170477841 -0.00019658085482941439 -0.9999883817937225 0.021575967728983722
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.24 0.01 0.1
+      }
+    }
+  ]
+  name "solid(44)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -3.693150486400173e-08 -1.521172252036263e-07 -3.810640634873742e-12
+  angularVelocity 5.5128455387474056e-06 1.6670038898661178e-07 -9.154923076374038e-07
+}
+Solid {
+  translation -0.48387539868025514 -1.4200041740455882 0.04990974479309422
+  rotation -0.5087320519819513 -0.01810304359538349 0.8607345578625369 1.5409956393026263e-06
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.23 0.01 0.1
+      }
+    }
+  ]
+  name "solid(43)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 8.508742785713434e-08 -1.8381437381777055e-09 1.4983690422538042e-10
+  angularVelocity 3.6623442416860646e-08 1.3034785264353654e-09 -3.2022379520191334e-08
+}
+Solid {
+  translation -1.0050474033825023 -0.17999951554228003 0.04992152120748535
+  rotation -2.0473275407659405e-05 -2.0468873851101154e-05 0.9999999995809352 1.5711031169468255
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.2 0.01 0.1
+      }
+    }
+  ]
+  name "solid(13)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -1.208751322123812e-08 6.3319299022605e-11 -3.1637696906727775e-11
+  angularVelocity -6.01980486597892e-11 1.152953738888802e-06 -5.029331932033039e-07
+}
+Solid {
+  translation -1.5066052530748637 0.33975923133982455 0.04992151999998833
+  rotation -4.111474961299201e-09 -4.16450348377174e-09 1 1.5836156159758812
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.2 0.01 0.1
+      }
+    }
+  ]
+  name "solid(46)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 2.7892679658151627e-09 3.5751260609988817e-11 9.144684944639655e-14
+  angularVelocity -7.150228563971981e-10 5.5785172444150754e-08 2.235241850463526e-17
+}
+Solid {
+  translation -0.6348904313542443 -0.6697832458537916 0.049921517113685115
+  rotation -1.3153429243776515e-07 -3.134139394646521e-07 0.9999999999999424 -3.14108841887225
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.2 0.01 0.1
+      }
+    }
+  ]
+  name "solid(45)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -4.8833102464056216e-08 1.6228517196491814e-09 1.3332915215936694e-10
+  angularVelocity -2.8920096544353043e-08 1.2258477514543024e-08 -2.2648572602986373e-08
+}
+Solid {
+  translation -0.8499615157541236 -0.26753264382301184 0.0498822768790929
+  rotation -1.8115282369488913e-06 9.96406981024179e-07 0.9999999999978628 0.016426432442502685
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(1)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity 3.731849827678015e-09 7.942334024774709e-10 8.678971615457543e-11
+  angularVelocity 1.2208713290407533e-09 -4.364591488053578e-10 -7.661757974372661e-09
+}
+Solid {
+  translation -0.8500748956247622 -0.08000093649538846 0.04988227944903767
+  rotation -0.008365215702073709 0.00013488846184483787 0.999965001873246 1.590544375964246e-05
+  children [
+    DEF innerWall Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.3 0.01 0.1
+      }
+    }
+  ]
+  name "solid(4)"
+  boundingObject USE innerWall
+  physics Physics {
+  }
+  linearVelocity -7.285106349337929e-09 -3.799395499125615e-10 2.1900774527239262e-11
+  angularVelocity 5.347008128381054e-09 -8.750083587583068e-11 3.031247578512183e-09
+}
+PointLight {
+  attenuation 0 0 1
+  location 0.17 -0.7 0.4
+  radius 80
+}
